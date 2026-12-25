@@ -1,8 +1,18 @@
+
 {
-    "student_name": "Nived Sagar",
-    "last_updated": "",
-    "weekly_progress": {
-        "work_completed": [],
-        "plan_for_next_week": []
-    }
+  "student_name": "K. Nivedsagar",
+  "week": "2026-W52",
+  "submission_date": "2026-12-25",
+  "weekly_progress": {
+    "work_completed": [
+      "Reviewed the previously done cuWX test results against the paper, identified the main gaps and planned six follow-up experiments.",
+      "Reproduced the paper's code-size overhead results for Rodinia and XSBench, and captured the real GPU kernels for GraphBIG and Chai.",
+      "Built the Parboil, Hetero-Mark and CUDA Samples suites, and ran runtime and load-time tests."
+    ],
+    "plan_for_next_week": [
+      "Compare the runtime and load-time results with the paper's reported figures.",
+      "Set up the remaining LLM suites (llama3, calm, yalm).",
+      "Begin the planned follow-up experiments, starting with how many GPU kernels cuWX covers, try and find other vulnerabilities in the Blackwell"
+    ]
+  }
 }
