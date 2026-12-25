@@ -1,5 +1,18 @@
 {
     "student_name": "Adarsh Prakash",
-    "last_updated": "",
-    "entries": []
+    "last_updated": "2026-12-25",
+    "entries": [
+        {
+            "week": "2026-W52",
+            "week_of": "2026-12-25",
+            "work_completed": [
+                "COMPLETED SOC PROJECT"
+            ],
+            "plan_for_next_week": [
+                "NA"
+            ],
+            "blockers": [],
+            "submission_date": "2026-12-25"
+        }
+    ]
 }

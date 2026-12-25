@@ -6,7 +6,7 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Name | Latest Week | Last Updated | Status | Top Blocker | Report |
 | --- | --- | --- | --- | --- | --- |
 | Abhishek Neogi | — | — | STALE | — | [View](students/abhishek-neogi/README.md) |
-| Adarsh Prakash | — | — | STALE | — | [View](students/adarsh-prakash/README.md) |
+| Adarsh Prakash | 2026-12-25 | 2026-12-25 | OK | — | [View](students/adarsh-prakash/README.md) |
 | Ankit Chakraborty | 2026-12-25 | 2026-12-25 | OK | — | [View](students/ankit-chakraborty/README.md) |
 | Sagar Kumar Panigrah | — | — | STALE | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | — | — | STALE | — | [View](students/rishita-mishra/README.md) |
@@ -20,6 +20,22 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Jasif Dar | — | — | STALE | — | [View](students/jasif-dar/README.md) |
 
 # Latest reports
+
+## Adarsh Prakash
+
+Project Associate. Week of 2026-12-25.
+
+### Completed
+
+- COMPLETED SOC PROJECT
+
+### Next week
+
+- NA
+
+### Blockers
+
+- None
 
 ## Ankit Chakraborty
 
