@@ -30,10 +30,11 @@ PhD Scholar. Week of 2026-12-25.
 - Made PPT and can present: Stream Register, Snicth, Indirection Stream register. Link : https://canva.link/ome3unh42vzw7s8
 - Read other given paper as well, but not included in PPT, just focusing on core concept of SSR.
 - Found few gaps but needed more thorough review.
+- Made TA instruction, for upcomming Compiler Design course.
 
 ### Next week
 
-- Got some Research paper to read to find gaps.
+- Finding research paper to read to find gaps.
 
 ### Blockers
 
