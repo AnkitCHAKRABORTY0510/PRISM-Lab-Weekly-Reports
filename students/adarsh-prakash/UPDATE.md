@@ -1,4 +1,4 @@
-<!-- Replace each "..." and the date, then commit. Start every item with "- ". Change the date each new week. -->
+<!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
 - Week of: 2026-12-25
 - Completed:
   - COMPLETED SOC PROJECT 

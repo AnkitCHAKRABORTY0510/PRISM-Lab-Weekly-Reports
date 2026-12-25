@@ -28,6 +28,7 @@ SECTION_PATTERN = re.compile(
     r"(?:[-*+]\s+|#+\s*)?\**(week of|completed|next week|blockers)\s*\**\s*:\s*\**\s*(.*)",
     re.IGNORECASE,
 )
+DIVIDER_PATTERN = re.compile(r"-{3,}|\*{3,}|_{3,}")
 LIST_ITEM_PATTERN = re.compile(r"\s*(?:[-*+]|\d+[.)])(?:\s+(.*))?")
 
 DATE_PLACEHOLDER = "yyyy-mm-dd"
@@ -52,15 +53,31 @@ class Student:
 # --- Reading UPDATE.md ------------------------------------------------------
 
 
-def split_into_sections(update_text: str) -> dict[str, list[str]]:
-    """Group the items of an UPDATE.md under their lowercase section names."""
+def split_into_week_blocks(update_text: str) -> list[list[str]]:
+    """Split an UPDATE.md into one list of lines per "Week of:" block."""
     visible_text = HTML_COMMENT_PATTERN.sub("", update_text)
+    week_blocks: list[list[str]] = [[]]
+    has_seen_week = False
+
+    for line in visible_text.splitlines():
+        if not line.strip() or DIVIDER_PATTERN.fullmatch(line.strip()):
+            continue
+        section_match = SECTION_PATTERN.fullmatch(line.rstrip())
+        is_week_line = section_match is not None and section_match.group(1).lower() == "week of"
+        if is_week_line and has_seen_week:
+            week_blocks.append([])
+        has_seen_week = has_seen_week or is_week_line
+        week_blocks[-1].append(line)
+
+    return week_blocks
+
+
+def split_into_sections(week_lines: list[str]) -> dict[str, list[str]]:
+    """Group the items of one week under their lowercase section names."""
     sections: dict[str, list[str]] = {}
     current_items = None
 
-    for line in visible_text.splitlines():
-        if not line.strip():
-            continue
+    for line in week_lines:
 
         section_match = SECTION_PATTERN.fullmatch(line.rstrip())
         if section_match:
@@ -89,9 +106,31 @@ def add_line_to_items(line: str, items: list[str]) -> None:
         raise ReportError(f'start each item with "- ": {line.strip()!r}')
 
 
-def parse_update(update_text: str, today: date) -> dict | None:
-    """Return the update as entry fields, or None if the template is unfilled."""
-    sections = split_into_sections(update_text)
+def parse_all_weeks(update_text: str, today: date) -> list[dict]:
+    """Return the entry fields of every filled-in week in an UPDATE.md."""
+    updates: dict[str, dict] = {}
+    for week_lines in split_into_week_blocks(update_text):
+        try:
+            update = parse_week(week_lines, today)
+        except ReportError as error:
+            first_line = week_lines[0].strip() if week_lines else "empty file"
+            raise ReportError(f"[{first_line}] {error}") from error
+        if update is None:
+            continue
+        # Usually a copied block whose date was not changed. Picking one of
+        # them would silently lose the other.
+        if update["week"] in updates:
+            raise ReportError(
+                f"two reports are for the same week ({updates[update['week']]['week_of']} "
+                f"and {update['week_of']}); change the date of the new one"
+            )
+        updates[update["week"]] = update
+    return list(updates.values())
+
+
+def parse_week(week_lines: list[str], today: date) -> dict | None:
+    """Return one week as entry fields, or None if the template is unfilled."""
+    sections = split_into_sections(week_lines)
     for section_name in ("week of", "completed", "next week", "blockers"):
         if section_name not in sections:
             raise ReportError(f'missing "{section_name.capitalize()}:" section')
@@ -263,8 +302,9 @@ def find_unregistered_folders(root: Path, students: list[Student]) -> list[str]:
 def apply_student_update(student: Student, today: date) -> bool:
     """Merge UPDATE.md into the student's history; return whether it changed.
 
-    Content is compared instead of file times because a Git checkout gives
-    every file a new modification time.
+    Weeks missing from UPDATE.md stay in the history. Content is compared
+    instead of file times because a Git checkout gives every file a new
+    modification time.
     """
     update_path = student.folder / "UPDATE.md"
     if not update_path.exists():
@@ -274,11 +314,18 @@ def apply_student_update(student: Student, today: date) -> bool:
     except UnicodeDecodeError as error:
         raise ReportError("file must be saved as UTF-8 text") from error
 
-    update = parse_update(update_text, today)
-    if update is None:
+    # Every week is parsed before any is saved, so a mistake changes nothing.
+    updates = parse_all_weeks(update_text, today)
+    changes = [save_week(student.progress["entries"], update, today) for update in updates]
+    if not any(changes):
         return False
 
-    entries = student.progress["entries"]
+    student.progress["last_updated"] = today.isoformat()
+    return True
+
+
+def save_week(entries: list[dict], update: dict, today: date) -> bool:
+    """Add or replace one week's entry; return whether anything changed."""
     saved_entry = next((entry for entry in entries if entry["week"] == update["week"]), None)
     if saved_entry is None:
         entries.append({**update, "submission_date": today.isoformat()})
@@ -287,8 +334,6 @@ def apply_student_update(student: Student, today: date) -> bool:
         return False
     else:
         saved_entry.update(update, submission_date=today.isoformat())
-
-    student.progress["last_updated"] = today.isoformat()
     return True
 
 

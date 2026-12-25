@@ -1,4 +1,4 @@
-<!-- Replace each "..." and the date, then commit. Start every item with "- ". Change the date each new week. -->
+<!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
 - Week of: 2026-12-25
 - Completed:
   - CacheSentry : verified on the Kria board that many secrets can be protected at once, measured the demand-paging cost, and re-ran the full test suite with all tests passing. Tested the protection on real crypto and ML programs. AES key recovery fell from 16/16 bytes to 0/16.Ran stress tests with 256 secrets at once, 200,000-trace leakage tests and heavy system load. The protection held in all of them

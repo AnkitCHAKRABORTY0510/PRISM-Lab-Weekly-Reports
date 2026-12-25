@@ -24,13 +24,37 @@ Every Friday before 8:00 PM IST.
 
 3. Commit to `main`, or open a pull request.
 
+## Every New Week
+
+Keep your old weeks. Add the new week above them, with its own date:
+
+```markdown
+- Week of: 2027-01-01
+- Completed:
+  - Wrote the results section
+- Next week:
+  - Revise the paper
+- Blockers:
+  - none
+
+---
+
+- Week of: 2026-12-25
+- Completed:
+  - Finished the baseline experiments
+- Next week:
+  - Write the results section
+- Blockers:
+  - none
+```
+
 GitHub Actions then adds the week to your `weekly-progress.json` history and
 refreshes your folder's `README.md` and the lab [DASHBOARD.md](../DASHBOARD.md).
 
 ## Rules
 
-- **Change the date every week.** Any date in the week works. Submitting the
-  same week again replaces that week's entry, so an old date overwrites old work.
+- **Give each new week its own date.** Any date in the week works. Two blocks for
+  the same week are rejected. Editing an old block updates that week's report.
 - `Completed` and `Next week` need at least one item each. Write `none` under
   `Blockers` if you have none.
 - Start every item with `- `.
