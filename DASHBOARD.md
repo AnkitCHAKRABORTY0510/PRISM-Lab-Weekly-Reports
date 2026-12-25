@@ -8,7 +8,7 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Abhishek Neogi | — | — | STALE | — | [View](students/abhishek-neogi/README.md) |
 | Adarsh Prakash | 2026-12-25 | 2026-12-25 | OK | — | [View](students/adarsh-prakash/README.md) |
 | Ankit Chakraborty | 2026-12-25 | 2026-12-25 | OK | — | [View](students/ankit-chakraborty/README.md) |
-| Sagar Kumar Panigrah | — | — | STALE | — | [View](students/sagar-kumar-panigrah/README.md) |
+| Sagar Kumar Panigrah | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | — | — | STALE | — | [View](students/rishita-mishra/README.md) |
 | Nitish Kalita | — | — | STALE | — | [View](students/nitish-kalita/README.md) |
 | Sheryoshi Ghosh | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sheryoshi-ghosh/README.md) |
@@ -65,6 +65,24 @@ Project Associate. Week of 2026-12-25.
 
 - Finishing all the cachesentry experiment overhead measurements.
 - Workshop planings.
+
+### Blockers
+
+- None
+
+## Sagar Kumar Panigrah
+
+Project Associate. Week of 2026-12-25.
+
+### Completed
+
+- Towards Zero-Stall Matrix Multiplication on Energy-Efficient RISC-V Clusters for Machine Learning Acceleration: https://arxiv.org/abs/2506.10921
+- A Compact, Low Power Transprecision ALU for Smart Edge Devices: https://arxiv.org/abs/2510.00333
+- Learned SystemVerilog coverage fundamentals
+
+### Next week
+
+- NA
 
 ### Blockers
 

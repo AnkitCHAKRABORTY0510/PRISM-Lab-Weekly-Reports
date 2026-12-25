@@ -3,6 +3,22 @@
 
 **Designation:** Project Associate
 
-**Last updated:** No report yet
+**Last updated:** 2026-12-25
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2026-12-25 (2026-W52)
+
+### Completed
+
+- Towards Zero-Stall Matrix Multiplication on Energy-Efficient RISC-V Clusters for Machine Learning Acceleration: https://arxiv.org/abs/2506.10921
+- A Compact, Low Power Transprecision ALU for Smart Edge Devices: https://arxiv.org/abs/2510.00333
+- Learned SystemVerilog coverage fundamentals
+
+### Next week
+
+- NA
+
+### Blockers
+
+- None

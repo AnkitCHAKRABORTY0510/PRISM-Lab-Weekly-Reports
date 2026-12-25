@@ -1,5 +1,20 @@
 {
     "student_name": "Sagar Kumar Panigrah",
-    "last_updated": "",
-    "entries": []
+    "last_updated": "2026-12-25",
+    "entries": [
+        {
+            "week": "2026-W52",
+            "week_of": "2026-12-25",
+            "work_completed": [
+                "Towards Zero-Stall Matrix Multiplication on Energy-Efficient RISC-V Clusters for Machine Learning Acceleration: https://arxiv.org/abs/2506.10921",
+                "A Compact, Low Power Transprecision ALU for Smart Edge Devices: https://arxiv.org/abs/2510.00333",
+                "Learned SystemVerilog coverage fundamentals"
+            ],
+            "plan_for_next_week": [
+                "NA"
+            ],
+            "blockers": [],
+            "submission_date": "2026-12-25"
+        }
+    ]
 }
