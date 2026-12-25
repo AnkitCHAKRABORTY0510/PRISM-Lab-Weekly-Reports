@@ -9,6 +9,7 @@
     Exploring potential research directions, problem statements, and application domains for the upcoming project.
 
 - Next week:
+  
     Continue refining the TESSERA framework, particularly its architecture, system model, protocol selection, and security mechanisms.
     Further establish the PQC project's problem statement, research objectives, scope, and implementation methodology.
   
