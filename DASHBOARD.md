@@ -18,3 +18,47 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | K. Nivedsagar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/nived-sagar/README.md) |
 | Rama Neeraj Dungala | — | — | STALE | — | [View](students/rama-neeraj-dungala/README.md) |
 | Jasif Dar | — | — | STALE | — | [View](students/jasif-dar/README.md) |
+
+# Latest reports
+
+## Pendurthi Pavan Sri Sai
+
+Intern. Week of 2026-12-25.
+
+### Completed
+
+- Completed and submitted the PHANTOM manuscript to ACM ASIA CCS 2027.
+- Planned the next phase of PHANTOM: a passive, monitoring-only setup running on a single laptop.
+- Assigned work to the interns and reviewed their Week 1 tasks.
+- Identified the MeitY Cyber Security Group call for project proposals as an opportunity for the PHANTOM extension in the IoT domain and the upcoming post-quantum project.
+
+### Next week
+
+- Set up the PHANTOM detector on a single laptop, keeping the existing testbed and records largely unchanged, and move all project data to a dedicated storage laptop.
+- Test the single-laptop setup and, once it passes, begin moving it to a single Raspberry Pi box.
+- Monitor the interns' progress on their Week 2 tasks; the hardware for their work is expected by 29 December 2026.
+- Begin preparing the MeitY proposal (last date: 31 January 2027). Sir, I would like to discuss this with you, particularly the scope and whether to submit one combined proposal or two separate ones.
+
+### Blockers
+
+- None
+
+## K. Nivedsagar
+
+Intern. Week of 2026-12-25.
+
+### Completed
+
+- Reviewed the previously done cuWX test results against the paper, identified the main gaps and planned six follow-up experiments.
+- Reproduced the paper's code-size overhead results for Rodinia and XSBench, and captured the real GPU kernels for GraphBIG and Chai.
+- Built the Parboil, Hetero-Mark and CUDA Samples suites, and ran runtime and load-time tests.
+
+### Next week
+
+- Compare the runtime and load-time results with the paper's reported figures.
+- Set up the remaining LLM suites (llama3, calm, yalm).
+- Begin the planned follow-up experiments, starting with how many GPU kernels cuWX covers, try and find other vulnerabilities in the Blackwell
+
+### Blockers
+
+- None

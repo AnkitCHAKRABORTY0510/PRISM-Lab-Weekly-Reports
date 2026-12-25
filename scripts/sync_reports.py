@@ -309,10 +309,16 @@ def render_student_readme(student: Student) -> str:
     ]
     for entry in reversed(progress["entries"]):
         lines += ["", f"## Week of {entry['week_of']} ({entry['week']})"]
-        lines += render_item_list("Completed", entry["work_completed"])
-        lines += render_item_list("Next week", entry["plan_for_next_week"])
-        lines += render_item_list("Blockers", entry["blockers"])
+        lines += render_entry_lists(entry)
     return "\n".join(lines) + "\n"
+
+
+def render_entry_lists(entry: dict) -> list[str]:
+    return [
+        *render_item_list("Completed", entry["work_completed"]),
+        *render_item_list("Next week", entry["plan_for_next_week"]),
+        *render_item_list("Blockers", entry["blockers"]),
+    ]
 
 
 def render_item_list(heading: str, items: list[str]) -> list[str]:
@@ -331,7 +337,24 @@ def render_dashboard(students: list[Student], today: date) -> str:
         "| --- | --- | --- | --- | --- | --- |",
     ]
     lines += [render_dashboard_row(student, today) for student in students]
+    lines += ["", "# Latest reports"]
+    for student in students:
+        lines += render_latest_report(student)
     return "\n".join(lines) + "\n"
+
+
+def render_latest_report(student: Student) -> list[str]:
+    """Return the student's newest report in full, or nothing if there is none."""
+    if not student.progress["entries"]:
+        return []
+    latest_entry = student.progress["entries"][-1]
+    return [
+        "",
+        f"## {student.progress['student_name']}",
+        "",
+        f"{student.role}. Week of {latest_entry['week_of']}.",
+        *render_entry_lists(latest_entry),
+    ]
 
 
 def render_dashboard_row(student: Student, today: date) -> str:
