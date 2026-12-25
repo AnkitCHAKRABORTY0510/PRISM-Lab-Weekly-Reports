@@ -34,7 +34,7 @@ PhD Scholar. Week of 2026-12-25.
 
 ### Next week
 
-- Finding research paper to read to find gaps.
+- Finding research paper to validate the gaps.
 
 ### Blockers
 

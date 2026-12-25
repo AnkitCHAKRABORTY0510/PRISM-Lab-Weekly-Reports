@@ -18,7 +18,7 @@ To report progress, edit [UPDATE.md](UPDATE.md).
 
 ### Next week
 
-- Finding research paper to read to find gaps.
+- Finding research paper to validate the gaps.
 
 ### Blockers
 
