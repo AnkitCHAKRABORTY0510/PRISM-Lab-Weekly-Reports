@@ -5,7 +5,7 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 
 | Name | Latest Week | Last Updated | Status | Top Blocker | Report |
 | --- | --- | --- | --- | --- | --- |
-| Abhishek Neogi | — | — | STALE | — | [View](students/abhishek-neogi/README.md) |
+| Abhishek Neogi | 2026-12-25 | 2026-12-25 | OK | — | [View](students/abhishek-neogi/README.md) |
 | Adarsh Prakash | 2026-12-25 | 2026-12-25 | OK | — | [View](students/adarsh-prakash/README.md) |
 | Ankit Chakraborty | 2026-12-25 | 2026-12-25 | OK | — | [View](students/ankit-chakraborty/README.md) |
 | Sagar Kumar Panigrah | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
@@ -20,6 +20,24 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Jasif Dar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/jasif-dar/README.md) |
 
 # Latest reports
+
+## Abhishek Neogi
+
+PhD Scholar. Week of 2026-12-25.
+
+### Completed
+
+- Made PPT and can present: Stream Register, Snicth, Indirection Stream register. Link : https://canva.link/ome3unh42vzw7s8
+- Read other given paper as well, but not included in PPT, just focusing on core concept of SSR.
+- Found few gaps but needed more thorough review.
+
+### Next week
+
+- Got some Research paper to read to find gaps.
+
+### Blockers
+
+- None
 
 ## Adarsh Prakash
 

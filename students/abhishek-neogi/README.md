@@ -3,6 +3,22 @@
 
 **Designation:** PhD Scholar
 
-**Last updated:** No report yet
+**Last updated:** 2026-12-25
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2026-12-25 (2026-W52)
+
+### Completed
+
+- Made PPT and can present: Stream Register, Snicth, Indirection Stream register. Link : https://canva.link/ome3unh42vzw7s8
+- Read other given paper as well, but not included in PPT, just focusing on core concept of SSR.
+- Found few gaps but needed more thorough review.
+
+### Next week
+
+- Got some Research paper to read to find gaps.
+
+### Blockers
+
+- None
