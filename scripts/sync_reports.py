@@ -60,7 +60,7 @@ def split_into_week_blocks(update_text: str) -> list[list[str]]:
     has_seen_week = False
 
     for line in visible_text.splitlines():
-        if not line.strip() or DIVIDER_PATTERN.fullmatch(line.strip()):
+        if DIVIDER_PATTERN.fullmatch(line.strip()):
             continue
         section_match = SECTION_PATTERN.fullmatch(line.rstrip())
         is_week_line = section_match is not None and section_match.group(1).lower() == "week of"
@@ -76,8 +76,12 @@ def split_into_sections(week_lines: list[str]) -> dict[str, list[str]]:
     """Group the items of one week under their lowercase section names."""
     sections: dict[str, list[str]] = {}
     current_items = None
+    follows_blank_line = False
 
     for line in week_lines:
+        if not line.strip():
+            follows_blank_line = True
+            continue
 
         section_match = SECTION_PATTERN.fullmatch(line.rstrip())
         if section_match:
@@ -88,22 +92,23 @@ def split_into_sections(week_lines: list[str]) -> dict[str, list[str]]:
             current_items = [inline_value] if inline_value else []
             sections[section_name] = current_items
         elif current_items is not None:
-            add_line_to_items(line, current_items)
+            add_line_to_items(line, current_items, follows_blank_line)
         elif not line.startswith("#"):
             raise ReportError(f'unexpected text before "Week of:": {line.strip()!r}')
+        follows_blank_line = False
 
     return sections
 
 
-def add_line_to_items(line: str, items: list[str]) -> None:
-    """Add a list item, or join an indented wrapped line to the item above it."""
+def add_line_to_items(line: str, items: list[str], follows_blank_line: bool) -> None:
+    """Add a list item or paragraph, or join a wrapped line to the item above."""
     item_match = LIST_ITEM_PATTERN.fullmatch(line.rstrip())
     if item_match:
         items.append((item_match.group(1) or "").strip())
-    elif line[0].isspace() and items:
-        items[-1] = f"{items[-1]} {line.strip()}".strip()
+    elif follows_blank_line or not items:
+        items.append(line.strip())
     else:
-        raise ReportError(f'start each item with "- ": {line.strip()!r}')
+        items[-1] = f"{items[-1]} {line.strip()}".strip()
 
 
 def parse_all_weeks(update_text: str, today: date) -> list[dict]:
@@ -113,7 +118,7 @@ def parse_all_weeks(update_text: str, today: date) -> list[dict]:
         try:
             update = parse_week(week_lines, today)
         except ReportError as error:
-            first_line = week_lines[0].strip() if week_lines else "empty file"
+            first_line = next((line.strip() for line in week_lines if line.strip()), "empty file")
             raise ReportError(f"[{first_line}] {error}") from error
         if update is None:
             continue

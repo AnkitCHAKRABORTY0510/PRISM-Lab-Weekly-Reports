@@ -57,7 +57,8 @@ refreshes your folder's `README.md` and the lab [DASHBOARD.md](../DASHBOARD.md).
   the same week are rejected. Editing an old block updates that week's report.
 - `Completed` and `Next week` need at least one item each. Write `none` under
   `Blockers` if you have none.
-- Start every item with `- `.
+- Start every item with `- `. Plain paragraphs also work if you leave a blank line
+  between them; each one becomes a separate point.
 - Do not edit `weekly-progress.json`, your folder's `README.md` or `DASHBOARD.md`.
   They are generated.
 - Do not modify another member's folder.
