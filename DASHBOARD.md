@@ -11,7 +11,7 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Sagar Kumar Panigrah | — | — | STALE | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | — | — | STALE | — | [View](students/rishita-mishra/README.md) |
 | Nitish Kalita | — | — | STALE | — | [View](students/nitish-kalita/README.md) |
-| Sheryoshi Ghosh | — | — | STALE | — | [View](students/sheryoshi-ghosh/README.md) |
+| Sheryoshi Ghosh | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sheryoshi-ghosh/README.md) |
 | Anupam Das | — | — | STALE | — | [View](students/anupam-das/README.md) |
 | Ritik Tiwari | — | — | STALE | — | [View](students/ritik-tiwari/README.md) |
 | Pendurthi Pavan Sri Sai | 2026-12-25 | 2026-12-25 | OK | — | [View](students/pavan-pendurthi/README.md) |
@@ -65,6 +65,26 @@ Project Associate. Week of 2026-12-25.
 
 - Finishing all the cachesentry experiment overhead measurements.
 - Workshop planings.
+
+### Blockers
+
+- None
+
+## Sheryoshi Ghosh
+
+Project Associate. Week of 2026-12-25.
+
+### Completed
+
+- Attack evaluation: Reproduced the reference paper's code injection attacks on the Jetson AGX Orin with CUDA 13, a platform not evaluated in the original work.
+- Defense: Identified that cuDEP does not prevent these attacks on the Jetson due to its different GPU driver. Ported the IOCTL layer to the Tegra driver, after which both evaluated attacks were blocked.
+- Benchmarking: Initiated the evaluation of cuDEP's performance overhead on the Jetson.
+
+### Next week
+
+- Complete the benchmarks and compare the results with those reported in the paper.
+- Investigate approaches to improve cuDEP's portability across drivers and CUDA versions, including compiler-level techniques.
+- Review two related papers: WarpGuard (https://arxiv.org/abs/2606.11871) and Honeycomb (https://www.usenix.org/conference/osdi23/presentation/mai).
 
 ### Blockers
 
