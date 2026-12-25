@@ -1,4 +1,4 @@
-# Nived Sagar
+# Nivedsagar
 
 **Designation:** Intern
 
