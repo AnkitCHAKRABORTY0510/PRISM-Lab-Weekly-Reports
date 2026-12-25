@@ -1,0 +1,67 @@
+{
+    "lab": "PRISM Lab, IIT Guwahati",
+    "members": [
+        {
+            "name": "Abhishek Neogi",
+            "role": "PhD Scholar",
+            "folder": "abhishek-neogi"
+        },
+        {
+            "name": "Adarsh Prakash",
+            "role": "Project Associate",
+            "folder": "adarsh-prakash"
+        },
+        {
+            "name": "Ankit Chakraborty",
+            "role": "Project Associate",
+            "folder": "ankit-chakraborty"
+        },
+        {
+            "name": "Sagar Kumar Panigrah",
+            "role": "Project Associate",
+            "folder": "Sagar-Kumar-Panigrah"
+        },
+        {
+            "name": "Rishita Mishra",
+            "role": "Phd Scholar",
+            "folder": "rishita-mishra"
+        },
+        {
+            "name": "Nitish Kalita",
+            "role": "Scientific Administrative Assistant",
+            "folder": "nitish-kalita"
+        },
+        {
+            "name": "Sheryoshi Ghosh",
+            "role": "Project Associate",
+            "folder": "Sheryoshi-Ghosh"
+        },
+        {
+            "name": "Anupam Das",
+            "role": "M.Tech Student",
+            "folder": "anupam-das"
+        },
+        {
+            "name": "Ritik Tiwari",
+            "role": "M.Tech Student",
+            "folder": "ritik-tiwari"
+        },
+        {
+            "name": "Pavan Pendurthi",
+            "role": "Intern",
+            "folder": "pavan-pendurthi"
+        },
+	{
+	    "name": "Nived Sagar",
+            "role": "Intern",
+            "folder": "Nived-Sagar"
+	},
+	{
+            "name": "Rama Neeraj Dungala",
+            "role": "Intern",
+            "folder": "Rama-Neeraj-Dungala"
+        }
+           
+    ]
+}
+
