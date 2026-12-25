@@ -6,6 +6,6 @@
   - Found few gaps but needed more thorough review.
   - Made TA instruction, for upcomming Compiler Design course.
 - Next week:
-  - Finding research paper to read to find gaps.
+  - Finding research paper to validate the gaps.
 - Blockers:
   - none
