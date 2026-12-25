@@ -17,7 +17,7 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Pendurthi Pavan Sri Sai | 2026-12-25 | 2026-12-25 | OK | — | [View](students/pavan-pendurthi/README.md) |
 | K. Nivedsagar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/nived-sagar/README.md) |
 | Rama Neeraj Dungala | — | — | STALE | — | [View](students/rama-neeraj-dungala/README.md) |
-| Jasif Dar | — | — | STALE | — | [View](students/jasif-dar/README.md) |
+| Jasif Dar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/jasif-dar/README.md) |
 
 # Latest reports
 
@@ -93,6 +93,27 @@ Intern. Week of 2026-12-25.
 - Compare the runtime and load-time results with the paper's reported figures.
 - Set up the remaining LLM suites (llama3, calm, yalm).
 - Begin the planned follow-up experiments, starting with how many GPU kernels cuWX covers, try and find other vulnerabilities in the Blackwell
+
+### Blockers
+
+- None
+
+## Jasif Dar
+
+Intern. Week of 2026-12-25.
+
+### Completed
+
+- TESSERA (Journal Extension of SEAM):
+- Refining the TESSERA framework, including its overall architecture, system model, design objectives, and research methodology.
+- Studying, evaluating, and finalizing the protocols, cryptographic mechanisms, communication models, and security components required for the proposed framework.
+- Upcoming Post-Quantum Cryptography (PQC) Project:
+- Exploring potential research directions, problem statements, and application domains for the upcoming project.
+
+### Next week
+
+- Continue refining the TESSERA framework, particularly its architecture, system model, protocol selection, and security mechanisms.
+- Further establish the PQC project's problem statement, research objectives, scope, and implementation methodology.
 
 ### Blockers
 
