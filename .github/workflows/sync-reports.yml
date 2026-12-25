@@ -1,0 +1,62 @@
+name: Sync weekly reports
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "students/**"
+  push:
+    branches: [main]
+    # Skip pushes that only touch files this workflow generates.
+    paths:
+      - "students/**"
+      - "!students/**/weekly-progress.json"
+      - "!students/**/README.md"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate reports
+        run: python3 scripts/sync_reports.py --check
+
+  sync:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    # Run one sync at a time so two pushes cannot overwrite each other's results.
+    concurrency:
+      group: sync-reports-main
+      cancel-in-progress: false
+    steps:
+      # Use the newest main, not the triggering commit, because a queued run may
+      # start after other updates have landed.
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Sync reports
+        id: sync
+        run: python3 scripts/sync_reports.py
+      # Also runs after a failed sync, so one malformed UPDATE.md does not block
+      # everyone else's report. The job is still marked as failed.
+      - name: Commit generated files
+        if: ${{ !cancelled() && steps.sync.outcome != 'skipped' }}
+        run: |
+          git add -- 'students/*/weekly-progress.json' 'students/*/README.md' DASHBOARD.md
+          if git diff --cached --quiet; then
+            echo "Generated files are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync weekly reports [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

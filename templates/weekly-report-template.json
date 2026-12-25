@@ -1,13 +1,18 @@
 {
     "student_name": "Your Full Name",
-    "week": "2026-W52",
-    "submission_date": "2026-12-25",
-    "weekly_progress": {
-        "work_completed": [
-            "Describe the work completed during this week."
-        ],
-        "plan_for_next_week": [
-            "Describe the work planned for next week."
-        ]
-    }
+    "last_updated": "2026-12-25",
+    "entries": [
+        {
+            "week": "2026-W52",
+            "week_of": "2026-12-25",
+            "submission_date": "2026-12-25",
+            "work_completed": [
+                "Describe the work completed during this week."
+            ],
+            "plan_for_next_week": [
+                "Describe the work planned for next week."
+            ],
+            "blockers": []
+        }
+    ]
 }

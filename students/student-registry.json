@@ -4,64 +4,80 @@
         {
             "name": "Abhishek Neogi",
             "role": "PhD Scholar",
-            "folder": "abhishek-neogi"
+            "folder": "abhishek-neogi",
+            "github": ""
         },
         {
             "name": "Adarsh Prakash",
             "role": "Project Associate",
-            "folder": "adarsh-prakash"
+            "folder": "adarsh-prakash",
+            "github": ""
         },
         {
             "name": "Ankit Chakraborty",
             "role": "Project Associate",
-            "folder": "ankit-chakraborty"
+            "folder": "ankit-chakraborty",
+            "github": "AnkitCHAKRABORTY0510"
         },
         {
             "name": "Sagar Kumar Panigrah",
             "role": "Project Associate",
-            "folder": "Sagar-Kumar-Panigrah"
+            "folder": "sagar-kumar-panigrah",
+            "github": ""
         },
         {
             "name": "Rishita Mishra",
             "role": "Phd Scholar",
-            "folder": "rishita-mishra"
+            "folder": "rishita-mishra",
+            "github": ""
         },
         {
             "name": "Nitish Kalita",
             "role": "Scientific Administrative Assistant",
-            "folder": "nitish-kalita"
+            "folder": "nitish-kalita",
+            "github": ""
         },
         {
             "name": "Sheryoshi Ghosh",
             "role": "Project Associate",
-            "folder": "Sheryoshi-Ghosh"
+            "folder": "sheryoshi-ghosh",
+            "github": ""
         },
         {
             "name": "Anupam Das",
             "role": "M.Tech Student",
-            "folder": "anupam-das"
+            "folder": "anupam-das",
+            "github": ""
         },
         {
             "name": "Ritik Tiwari",
             "role": "M.Tech Student",
-            "folder": "ritik-tiwari"
+            "folder": "ritik-tiwari",
+            "github": ""
         },
         {
             "name": "Pavan Pendurthi",
             "role": "Intern",
-            "folder": "pavan-pendurthi"
+            "folder": "pavan-pendurthi",
+            "github": ""
         },
-	{
-	    "name": "Nived Sagar",
+        {
+            "name": "Nived Sagar",
             "role": "Intern",
-            "folder": "Nived-Sagar"
-	},
-	{
+            "folder": "nived-sagar",
+            "github": "nxvedsagar"
+        },
+        {
             "name": "Rama Neeraj Dungala",
             "role": "Intern",
-            "folder": "Rama-Neeraj-Dungala"
+            "folder": "rama-neeraj-dungala",
+            "github": ""
+        },
+        {
+            "name": "Jasif Dar",
+            "role": "Intern",
+            "folder": "jasif-dar",
+            "github": ""
         }
-           
     ]
 }
-
