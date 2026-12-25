@@ -14,7 +14,7 @@ Status as of 2026-12-25. STALE means no update in more than 7 days, or no report
 | Sheryoshi Ghosh | — | — | STALE | — | [View](students/sheryoshi-ghosh/README.md) |
 | Anupam Das | — | — | STALE | — | [View](students/anupam-das/README.md) |
 | Ritik Tiwari | — | — | STALE | — | [View](students/ritik-tiwari/README.md) |
-| Pavan Pendurthi | — | — | STALE | — | [View](students/pavan-pendurthi/README.md) |
+| Pendurthi Pavan Sri Sai | 2026-12-25 | 2026-12-25 | OK | — | [View](students/pavan-pendurthi/README.md) |
 | K. Nivedsagar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/nived-sagar/README.md) |
 | Rama Neeraj Dungala | — | — | STALE | — | [View](students/rama-neeraj-dungala/README.md) |
 | Jasif Dar | — | — | STALE | — | [View](students/jasif-dar/README.md) |
