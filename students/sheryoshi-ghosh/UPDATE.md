@@ -1,8 +1,12 @@
 <!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
-- Week of: YYYY-MM-DD
+- Week of: 2026-12-25
 - Completed:
-  - ...
+  - Attack evaluation: Reproduced the reference paper's code injection attacks on the Jetson AGX Orin with CUDA 13, a platform not evaluated in the original work.
+  - Defense: Identified that cuDEP does not prevent these attacks on the Jetson due to its different GPU driver. Ported the IOCTL layer to the Tegra driver, after which both evaluated attacks were blocked.
+  - Benchmarking: Initiated the evaluation of cuDEP's performance overhead on the Jetson.
 - Next week:
-  - ...
+  - Complete the benchmarks and compare the results with those reported in the paper.
+  - Investigate approaches to improve cuDEP's portability across drivers and CUDA versions, including compiler-level techniques.
+  - Review two related papers: WarpGuard (https://arxiv.org/abs/2606.11871) and Honeycomb (https://www.usenix.org/conference/osdi23/presentation/mai).
 - Blockers:
   - none
