@@ -12,6 +12,9 @@ on:
       - "students/**"
       - "!students/**/weekly-progress.json"
       - "!students/**/README.md"
+      # Website changes also need to be published.
+      - "website/**"
+      - "scripts/**"
 
 permissions:
   contents: read
@@ -36,6 +39,8 @@ jobs:
     concurrency:
       group: sync-reports-main
       cancel-in-progress: false
+    outputs:
+      site_result: ${{ steps.upload_site.outcome }}
     steps:
       # Use the newest main, not the triggering commit, because a queued run may
       # start after other updates have landed.
@@ -60,3 +65,29 @@ jobs:
           git commit -m "chore: sync weekly reports [skip ci]"
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Build website
+        id: build_site
+        if: ${{ !cancelled() && steps.sync.outcome != 'skipped' }}
+        run: python3 scripts/build_site.py "$RUNNER_TEMP/site"
+      - name: Upload website
+        id: upload_site
+        if: ${{ !cancelled() && steps.build_site.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
+
+  publish-website:
+    needs: sync
+    # A malformed UPDATE.md fails the sync job, but the valid reports still go out.
+    if: ${{ !cancelled() && needs.sync.outputs.site_result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish website
+        id: publish
+        uses: actions/deploy-pages@v5
