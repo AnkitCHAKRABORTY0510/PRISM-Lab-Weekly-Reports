@@ -3,6 +3,20 @@
 
 **Designation:** Scientific Administrative Assistant
 
-**Last updated:** No report yet
+**Last updated:** 2026-12-27
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2026-12-25 (2026-W52)
+
+### Completed
+
+- Due to my MCA 1st Semester End-Term Examinations, I am unable to focus on project work until tomorrow, 26th December, as it is my last exam. I will resume working on the project from next week.
+
+### Next week
+
+- Resume working on the project.
+
+### Blockers
+
+- None

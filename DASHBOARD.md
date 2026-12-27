@@ -10,7 +10,7 @@ Status as of 2026-12-27. STALE means no update in more than 7 days, or no report
 | Ankit Chakraborty | 2026-12-25 | 2026-12-25 | OK | — | [View](students/ankit-chakraborty/README.md) |
 | Sagar Kumar Panigrah | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | 2026-12-25 | 2026-12-25 | OK | — | [View](students/rishita-mishra/README.md) |
-| Nitish Kalita | — | — | STALE | — | [View](students/nitish-kalita/README.md) |
+| Nitish Kalita | 2026-12-25 | 2026-12-27 | OK | — | [View](students/nitish-kalita/README.md) |
 | Sheryoshi Ghosh | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sheryoshi-ghosh/README.md) |
 | Anupam Das | — | — | STALE | — | [View](students/anupam-das/README.md) |
 | Ritik Tiwari | — | — | STALE | — | [View](students/ritik-tiwari/README.md) |
@@ -126,6 +126,22 @@ Phd Scholar. Week of 2026-12-25.
 ### Next week
 
 - NA
+
+### Blockers
+
+- None
+
+## Nitish Kalita
+
+Scientific Administrative Assistant. Week of 2026-12-25.
+
+### Completed
+
+- Due to my MCA 1st Semester End-Term Examinations, I am unable to focus on project work until tomorrow, 26th December, as it is my last exam. I will resume working on the project from next week.
+
+### Next week
+
+- Resume working on the project.
 
 ### Blockers
 

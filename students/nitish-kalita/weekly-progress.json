@@ -1,5 +1,18 @@
 {
     "student_name": "Nitish Kalita",
-    "last_updated": "",
-    "entries": []
+    "last_updated": "2026-12-27",
+    "entries": [
+        {
+            "week": "2026-W52",
+            "week_of": "2026-12-25",
+            "work_completed": [
+                "Due to my MCA 1st Semester End-Term Examinations, I am unable to focus on project work until tomorrow, 26th December, as it is my last exam. I will resume working on the project from next week."
+            ],
+            "plan_for_next_week": [
+                "Resume working on the project."
+            ],
+            "blockers": [],
+            "submission_date": "2026-12-27"
+        }
+    ]
 }
