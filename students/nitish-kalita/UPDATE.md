@@ -3,6 +3,6 @@
 - Completed:
    - Due to my MCA 1st Semester End-Term Examinations, I am unable to focus on project work until tomorrow, 26th December, as it is my last exam. I will resume working on the project from next week. 
 - Next week:
-  - 
+  - Resume working on the project.
 - Blockers:
   - none
