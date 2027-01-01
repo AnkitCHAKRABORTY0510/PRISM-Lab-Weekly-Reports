@@ -28,3 +28,27 @@ To report progress, edit [UPDATE.md](UPDATE.md).
 ### Blockers
 
 - None
+  
+## Week of 2027-01-01 (2026-W53)
+
+### Completed
+
+- TRM vs. MVP paper results (Mon 28 Dec): Finalised the comparison of TRM (measured on the KR260) with the results reported by MVP, the current state of the art. AP50 drop vs. every frame: 0.2 at 33.5% of frames (MVP below 1), 0.3 at a 20% budget (MVP 2.9 / 3.6), 0.2 in adaptive mode (MVP 1.3–1.6). Worst-case new-object delay: 136 ms vs. 235 ms in MVP's setup.
+- TRM paper implementation results (Mon 28 Dec): Prepared the implementation table for the activity-check kernel on the FPGA: 100 MHz with timing met (up to ≈164 MHz), 11.8% LUT, 2.1% flip-flop and BRAM, 1 DSP. One check takes 0.46 ms on the FPGA vs. 0.67 ms on the ARM.
+- TRM paper ablation study (Mon 28 Dec): Built the ablation table and three ablation charts (MOT20, SSD-MobileNetV2). Running the detector in the background lowers P99 latency from 34.1 to 14.4 ms; the drift score gives 75.2% agreement vs. 66.0% for the motion score; 4 tiles is the best trade-off.
+- TRM method analysis (Tue 29 Dec): Compared the drift score and the motion score and documented why the drift score tracks how stale the detections are.
+- Literature review (Tue 29 Dec): Read *Euphrates: Algorithm-SoC Co-Design for Low-Power Mobile Continuous Vision* (Zhu et al., ISCA 2018). It runs the CNN only on some frames and moves the boxes on the other frames using motion vectors from the camera's image signal processor, with a fixed or adaptive gap between CNN runs. Noted it as the periodic-schedule approach that TRM compares against: TRM instead triggers the detector when a region changes.
+- TRM presentation (Tue 29 Dec): Redesigned the problem slide with an animated illustration of frames skipped by a slow detector, and updated the architecture slide.
+- TRM code repository (Wed 30 Dec): Set up a private GitHub repository with the HLS kernel, hardware build scripts, board software, analysis scripts, results for all datasets and detectors, and the paper figures.
+- TRM presentation (Wed 30 Dec): Added the related papers for each scheduling approach (Euphrates, MVP, Glimpse, Reducto).
+- TRM paper figures and naming (Thu 31 Dec): Renamed the FPGA step to "activity check" in all figures, tables, slides and the repository, to keep it clearly distinct from the detector stage.
+- TRM vs. MVP analysis (Thu 31 Dec): Analysed where TRM improves on MVP: over 85% smaller accuracy loss at the same detector rate and 36–42% lower worst-case new-object delay, with comparable tail latency.
+- TRM vs. MVP new-person visualisation (Thu 31 Dec): Wrote a script that shows, on real MOT20 frames, when TRM and MVP first detect a person entering the scene; selecting examples from the ground truth (in progress).
+
+### Next week
+
+- I will present my TRM work (results and comparison with MVP).
+
+### Blockers
+
+- None
