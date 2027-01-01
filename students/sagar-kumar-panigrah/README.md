@@ -3,9 +3,25 @@
 
 **Designation:** Project Associate
 
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2027-01-01 (2026-W53)
+
+### Completed
+
+- Shuhai: Benchmarking High Bandwidth Memory on FPGAs: https://wangzeke.github.io/doc/shuhai_fccm_20.pdf
+- When HLS Meets FPGA HBM: Benchmarking and Bandwidth Optimization: https://arxiv.org/abs/2010.06075
+- HBM Connect: High-Performance HLS Interconnect for FPGA HBM: https://pmc.ncbi.nlm.nih.gov/articles/PMC8019327/
+
+### Next week
+
+- NA
+
+### Blockers
+
+- None
 
 ## Week of 2026-12-25 (2026-W52)
 

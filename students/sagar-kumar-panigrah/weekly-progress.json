@@ -1,6 +1,6 @@
 {
     "student_name": "Sagar Kumar Panigrah",
-    "last_updated": "2026-12-25",
+    "last_updated": "2027-01-01",
     "entries": [
         {
             "week": "2026-W52",
@@ -15,6 +15,20 @@
             ],
             "blockers": [],
             "submission_date": "2026-12-25"
+        },
+        {
+            "week": "2026-W53",
+            "week_of": "2027-01-01",
+            "work_completed": [
+                "Shuhai: Benchmarking High Bandwidth Memory on FPGAs: https://wangzeke.github.io/doc/shuhai_fccm_20.pdf",
+                "When HLS Meets FPGA HBM: Benchmarking and Bandwidth Optimization: https://arxiv.org/abs/2010.06075",
+                "HBM Connect: High-Performance HLS Interconnect for FPGA HBM: https://pmc.ncbi.nlm.nih.gov/articles/PMC8019327/"
+            ],
+            "plan_for_next_week": [
+                "NA"
+            ],
+            "blockers": [],
+            "submission_date": "2027-01-01"
         }
     ]
 }

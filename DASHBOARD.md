@@ -8,7 +8,7 @@ Status as of 2027-01-01. STALE means no update in more than 7 days, or no report
 | Abhishek Neogi | 2026-12-25 | 2026-12-25 | OK | — | [View](students/abhishek-neogi/README.md) |
 | Adarsh Prakash | 2027-01-01 | 2027-01-01 | OK | — | [View](students/adarsh-prakash/README.md) |
 | Ankit Chakraborty | 2027-01-01 | 2027-01-01 | OK | — | [View](students/ankit-chakraborty/README.md) |
-| Sagar Kumar Panigrah | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
+| Sagar Kumar Panigrah | 2027-01-01 | 2027-01-01 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | 2026-12-25 | 2026-12-25 | OK | — | [View](students/rishita-mishra/README.md) |
 | Nitish Kalita | 2026-12-25 | 2026-12-27 | OK | — | [View](students/nitish-kalita/README.md) |
 | Sheryoshi Ghosh | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sheryoshi-ghosh/README.md) |
@@ -94,13 +94,13 @@ Project Associate. Week of 2027-01-01.
 
 ## Sagar Kumar Panigrah
 
-Project Associate. Week of 2026-12-25.
+Project Associate. Week of 2027-01-01.
 
 ### Completed
 
-- Towards Zero-Stall Matrix Multiplication on Energy-Efficient RISC-V Clusters for Machine Learning Acceleration: https://arxiv.org/abs/2506.10921
-- A Compact, Low Power Transprecision ALU for Smart Edge Devices: https://arxiv.org/abs/2510.00333
-- Learned SystemVerilog coverage fundamentals
+- Shuhai: Benchmarking High Bandwidth Memory on FPGAs: https://wangzeke.github.io/doc/shuhai_fccm_20.pdf
+- When HLS Meets FPGA HBM: Benchmarking and Bandwidth Optimization: https://arxiv.org/abs/2010.06075
+- HBM Connect: High-Performance HLS Interconnect for FPGA HBM: https://pmc.ncbi.nlm.nih.gov/articles/PMC8019327/
 
 ### Next week
 
