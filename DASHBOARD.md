@@ -10,7 +10,7 @@ Status as of 2027-01-01. STALE means no update in more than 7 days, or no report
 | Ankit Chakraborty | 2027-01-01 | 2027-01-01 | OK | — | [View](students/ankit-chakraborty/README.md) |
 | Sagar Kumar Panigrah | 2027-01-01 | 2027-01-01 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | 2026-12-25 | 2026-12-25 | OK | — | [View](students/rishita-mishra/README.md) |
-| Nitish Kalita | 2026-12-25 | 2026-12-27 | OK | — | [View](students/nitish-kalita/README.md) |
+| Nitish Kalita | 2027-01-01 | 2027-01-01 | OK | — | [View](students/nitish-kalita/README.md) |
 | Sheryoshi Ghosh | 2027-01-01 | 2027-01-01 | OK | — | [View](students/sheryoshi-ghosh/README.md) |
 | Anupam Das | — | — | STALE | — | [View](students/anupam-das/README.md) |
 | Ritik Tiwari | — | — | STALE | — | [View](students/ritik-tiwari/README.md) |
@@ -137,15 +137,15 @@ Phd Scholar. Week of 2026-12-25.
 
 ## Nitish Kalita
 
-Scientific Administrative Assistant. Week of 2026-12-25.
+Scientific Administrative Assistant. Week of 2027-01-01.
 
 ### Completed
 
-- Due to my MCA 1st Semester End-Term Examinations, I am unable to focus on project work until tomorrow, 26th December, as it is my last exam. I will resume working on the project from next week.
+- after completed dataset selection and review papers now checking event condition consistency on  cyber-physical system in selected TU-delft CPPS dataset and also doing NPTEl youtube course on "Digital protection of power system" "https://youtu.be/aVOxKzB634Y?si=riSYPc8BCpgzcdeU" .
 
 ### Next week
 
-- Resume working on the project.
+- I will present my project  what i have completed yrt  and what novelty i will work on.
 
 ### Blockers
 

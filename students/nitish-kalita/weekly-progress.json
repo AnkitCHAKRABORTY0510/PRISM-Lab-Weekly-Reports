@@ -1,6 +1,6 @@
 {
     "student_name": "Nitish Kalita",
-    "last_updated": "2026-12-27",
+    "last_updated": "2027-01-01",
     "entries": [
         {
             "week": "2026-W52",
@@ -13,6 +13,18 @@
             ],
             "blockers": [],
             "submission_date": "2026-12-27"
+        },
+        {
+            "week": "2026-W53",
+            "week_of": "2027-01-01",
+            "work_completed": [
+                "after completed dataset selection and review papers now checking event condition consistency on  cyber-physical system in selected TU-delft CPPS dataset and also doing NPTEl youtube course on \"Digital protection of power system\" \"https://youtu.be/aVOxKzB634Y?si=riSYPc8BCpgzcdeU\" ."
+            ],
+            "plan_for_next_week": [
+                "I will present my project  what i have completed yrt  and what novelty i will work on."
+            ],
+            "blockers": [],
+            "submission_date": "2027-01-01"
         }
     ]
 }
