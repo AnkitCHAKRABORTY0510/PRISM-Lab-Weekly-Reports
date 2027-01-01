@@ -1,8 +1,11 @@
-<!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
-- Week of: YYYY-MM-DD
+- Week of: 2026-12-28
 - Completed:
-  - ...
+  - Read two GPU security papers: Honeycomb (OSDI 2023) and WarpGuard (arXiv 2606.11871)
+  - Worked on implementing Aegis on the Blackwell GPU workstation (in progress)
+  - Read about graph-based applications for a combined cuDEP and Aegis implementation, and its feasibility
+  - Started reading the IEEE Access paper on a cyber-physical power system dataset for digital substations
 - Next week:
-  - ...
+  - Continue reading the cyber-physical power system and digital substation paper
+  - Get a working implementation running on graph-based applications on the GPU
 - Blockers:
-  - none
+  - Implementation and understanding Aegis codebase
