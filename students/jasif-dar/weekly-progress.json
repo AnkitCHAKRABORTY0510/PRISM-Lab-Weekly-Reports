@@ -1,6 +1,6 @@
 {
     "student_name": "Jasif Dar",
-    "last_updated": "2026-12-25",
+    "last_updated": "2027-01-01",
     "entries": [
         {
             "week": "2026-W52",
@@ -18,6 +18,22 @@
             ],
             "blockers": [],
             "submission_date": "2026-12-25"
+        },
+        {
+            "week": "2026-W53",
+            "week_of": "2027-01-01",
+            "work_completed": [
+                "Hardware Setup and Flashing:",
+                "Setting up the hardware environment required for implementation and testing.",
+                "Flashing the hardware and carrying out the associated configuration."
+            ],
+            "plan_for_next_week": [
+                "Continue hardware configuration and verify the setup through basic functional testing.",
+                "Continue refining the TESSERA framework, particularly its architecture, system model, protocol selection, and security mechanisms.",
+                "Further establish the PQC project's problem statement, research objectives, scope, and implementation methodology."
+            ],
+            "blockers": [],
+            "submission_date": "2027-01-01"
         }
     ]
 }

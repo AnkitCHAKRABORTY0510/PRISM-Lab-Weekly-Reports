@@ -3,9 +3,27 @@
 
 **Designation:** Intern
 
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2027-01-01 (2026-W53)
+
+### Completed
+
+- Hardware Setup and Flashing:
+- Setting up the hardware environment required for implementation and testing.
+- Flashing the hardware and carrying out the associated configuration.
+
+### Next week
+
+- Continue hardware configuration and verify the setup through basic functional testing.
+- Continue refining the TESSERA framework, particularly its architecture, system model, protocol selection, and security mechanisms.
+- Further establish the PQC project's problem statement, research objectives, scope, and implementation methodology.
+
+### Blockers
+
+- None
 
 ## Week of 2026-12-25 (2026-W52)
 

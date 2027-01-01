@@ -17,7 +17,7 @@ Status as of 2027-01-01. STALE means no update in more than 7 days, or no report
 | Pendurthi Pavan Sri Sai | 2026-12-28 | 2027-01-01 | OK | KESTREL patent: need your approval, Sir, and the institute's clearance to file before 10 January 2027. | [View](students/pavan-pendurthi/README.md) |
 | K. Nivedsagar | 2027-01-01 | 2027-01-01 | OK | Implementation and understanding Aegis codebase | [View](students/nived-sagar/README.md) |
 | Rama Neeraj Dungala | — | — | STALE | — | [View](students/rama-neeraj-dungala/README.md) |
-| Jasif Dar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/jasif-dar/README.md) |
+| Jasif Dar | 2027-01-01 | 2027-01-01 | OK | — | [View](students/jasif-dar/README.md) |
 
 # Latest reports
 
@@ -217,18 +217,17 @@ Intern. Week of 2027-01-01.
 
 ## Jasif Dar
 
-Intern. Week of 2026-12-25.
+Intern. Week of 2027-01-01.
 
 ### Completed
 
-- TESSERA (Journal Extension of SEAM):
-- Refining the TESSERA framework, including its overall architecture, system model, design objectives, and research methodology.
-- Studying, evaluating, and finalizing the protocols, cryptographic mechanisms, communication models, and security components required for the proposed framework.
-- Upcoming Post-Quantum Cryptography (PQC) Project:
-- Exploring potential research directions, problem statements, and application domains for the upcoming project.
+- Hardware Setup and Flashing:
+- Setting up the hardware environment required for implementation and testing.
+- Flashing the hardware and carrying out the associated configuration.
 
 ### Next week
 
+- Continue hardware configuration and verify the setup through basic functional testing.
 - Continue refining the TESSERA framework, particularly its architecture, system model, protocol selection, and security mechanisms.
 - Further establish the PQC project's problem statement, research objectives, scope, and implementation methodology.
 
