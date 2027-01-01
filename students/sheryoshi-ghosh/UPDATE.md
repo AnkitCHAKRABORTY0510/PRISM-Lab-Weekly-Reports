@@ -1,12 +1,14 @@
 <!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
-- Week of: 2026-12-25
+- Week of: 2027-01-01
 - Completed:
-  - Attack evaluation: Reproduced the reference paper's code injection attacks on the Jetson AGX Orin with CUDA 13, a platform not evaluated in the original work.
-  - Defense: Identified that cuDEP does not prevent these attacks on the Jetson due to its different GPU driver. Ported the IOCTL layer to the Tegra driver, after which both evaluated attacks were blocked.
-  - Benchmarking: Initiated the evaluation of cuDEP's performance overhead on the Jetson.
+  - Benchmarking: Completed the cuDEP overhead evaluation on the Jetson AGX Orin and compared it with the paper. The return checks add about 0.24% kernel time on average, which is within measurement noise (paper: 0.05%).
+  - Optimization: Identified why cuDEP slowed program loading on the Jetson and built a faster version, reducing the average load-time overhead from about 290% to about 6%. Both code injection attacks are still blocked (10/10 runs each).
+  - cuDEP limitation: Built a test GPU service with a deliberately planted memory bug and attacked only its data, without injecting code. The attack succeeded both with and without cuDEP (model accuracy fell from 96.8% to 49.8%), as cuDEP protects code and not data.
+  - Aegis: Ran the Aegis framework on the Jetson alone and together with cuDEP. The same attack had no effect when the whole program was moved to Aegis, but still succeeded when only part of it was moved.
+  - Literature review: Studied WarpGuard and Honeycomb, and surveyed related GPU security work to identify open research gaps.
+  - Graph applications: Started exploring graph-based vulnerabilities. In a CPU-only check, malformed graphs caused the Rodinia BFS code to corrupt its results or read another user's data. Prepared a test plan for cuDEP and Aegis.
 - Next week:
-  - Complete the benchmarks and compare the results with those reported in the paper.
-  - Investigate approaches to improve cuDEP's portability across drivers and CUDA versions, including compiler-level techniques.
-  - Review two related papers: WarpGuard (https://arxiv.org/abs/2606.11871) and Honeycomb (https://www.usenix.org/conference/osdi23/presentation/mai).
+  - Build and run a graph-based test suite (starting with BFS and SpMV) with no defense, cuDEP, Aegis, and both, to look for gaps or vulnerabilities.
+  - Repeat the malformed-graph tests on the Jetson GPU.
+  - Test whether read-only memory can protect model and graph data from being modified.
 - Blockers:
-  - none
