@@ -14,7 +14,7 @@ Status as of 2027-01-01. STALE means no update in more than 7 days, or no report
 | Sheryoshi Ghosh | 2027-01-01 | 2027-01-01 | OK | — | [View](students/sheryoshi-ghosh/README.md) |
 | Anupam Das | — | — | STALE | — | [View](students/anupam-das/README.md) |
 | Ritik Tiwari | — | — | STALE | — | [View](students/ritik-tiwari/README.md) |
-| Pendurthi Pavan Sri Sai | 2026-12-25 | 2026-12-25 | OK | — | [View](students/pavan-pendurthi/README.md) |
+| Pendurthi Pavan Sri Sai | 2026-12-28 | 2027-01-01 | OK | KESTREL patent: need your approval, Sir, and the institute's clearance to file before 10 January 2027. | [View](students/pavan-pendurthi/README.md) |
 | K. Nivedsagar | 2026-12-28 | 2027-01-01 | OK | Implementation and understanding Aegis codebase | [View](students/nived-sagar/README.md) |
 | Rama Neeraj Dungala | — | — | STALE | — | [View](students/rama-neeraj-dungala/README.md) |
 | Jasif Dar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/jasif-dar/README.md) |
@@ -176,25 +176,24 @@ Project Associate. Week of 2027-01-01.
 
 ## Pendurthi Pavan Sri Sai
 
-Intern. Week of 2026-12-25.
+Intern. Week of 2026-12-28.
 
 ### Completed
 
-- Completed and submitted the PHANTOM manuscript to ACM ASIA CCS 2027.
-- Planned the next phase of PHANTOM: a passive, monitoring-only setup running on a single laptop.
-- Assigned work to the interns and reviewed their Week 1 tasks.
-- Identified the MeitY Cyber Security Group call for project proposals as an opportunity for the PHANTOM extension in the IoT domain and the upcoming post-quantum project.
+- Completed the MeitY proposal.
+- Completed the end-to-end connectivity of the HeavyHand project.
+- Continued the PHANTOM confirmatory test (Test B3) and finalised the scoring script for the upcoming attack test (Test A3).
 
 ### Next week
 
-- Set up the PHANTOM detector on a single laptop, keeping the existing testbed and records largely unchanged, and move all project data to a dedicated storage laptop.
-- Test the single-laptop setup and, once it passes, begin moving it to a single Raspberry Pi box.
-- Monitor the interns' progress on their Week 2 tasks; the hardware for their work is expected by 29 December 2026.
-- Begin preparing the MeitY proposal (last date: 31 January 2027). Sir, I would like to discuss this with you, particularly the scope and whether to submit one combined proposal or two separate ones.
+- File the KESTREL patent before 10 January 2027, ahead of the KESTREL paper submission to ATC 2027 on 19 January 2027.
+- Review the MeitY proposal with you, Sir, and make any changes needed before submission (last date: 31 January 2027).
+- Continue PHANTOM Test B3, prepare for Test A3 on 12 and 13 January 2027, and review the interns' Week 2 work.
 
 ### Blockers
 
-- None
+- KESTREL patent: need your approval, Sir, and the institute's clearance to file before 10 January 2027.
+- MeitY proposal: need your review, Sir, and forwarding by the Head of the Institution before submission on the portal by 31 January 2027.
 
 ## K. Nivedsagar
 

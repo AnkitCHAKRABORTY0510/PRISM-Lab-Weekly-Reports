@@ -1,6 +1,6 @@
 {
     "student_name": "Pendurthi Pavan Sri Sai",
-    "last_updated": "2026-12-25",
+    "last_updated": "2027-01-01",
     "entries": [
         {
             "week": "2026-W52",
@@ -19,6 +19,25 @@
                 "Begin preparing the MeitY proposal (last date: 31 January 2027). Sir, I would like to discuss this with you, particularly the scope and whether to submit one combined proposal or two separate ones."
             ],
             "blockers": []
+        },
+        {
+            "week": "2026-W53",
+            "week_of": "2026-12-28",
+            "work_completed": [
+                "Completed the MeitY proposal.",
+                "Completed the end-to-end connectivity of the HeavyHand project.",
+                "Continued the PHANTOM confirmatory test (Test B3) and finalised the scoring script for the upcoming attack test (Test A3)."
+            ],
+            "plan_for_next_week": [
+                "File the KESTREL patent before 10 January 2027, ahead of the KESTREL paper submission to ATC 2027 on 19 January 2027.",
+                "Review the MeitY proposal with you, Sir, and make any changes needed before submission (last date: 31 January 2027).",
+                "Continue PHANTOM Test B3, prepare for Test A3 on 12 and 13 January 2027, and review the interns' Week 2 work."
+            ],
+            "blockers": [
+                "KESTREL patent: need your approval, Sir, and the institute's clearance to file before 10 January 2027.",
+                "MeitY proposal: need your review, Sir, and forwarding by the Head of the Institution before submission on the portal by 31 January 2027."
+            ],
+            "submission_date": "2027-01-01"
         }
     ]
 }
