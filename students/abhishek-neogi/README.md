@@ -3,9 +3,27 @@
 
 **Designation:** PhD Scholar
 
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2027-01-01 (2026-W53)
+
+### Completed
+
+- Presented the Stream register PPT.
+- Read MC-CGRA Paper
+- Started reading Synchronous Data flow paper.
+
+### Next week
+
+- Keep reading ynchronous Dataflow paper
+- Try to complete the shared Compiler paper provided today
+- Heterogeneous SoC paper provided today
+
+### Blockers
+
+- None
 
 ## Week of 2026-12-25 (2026-W52)
 

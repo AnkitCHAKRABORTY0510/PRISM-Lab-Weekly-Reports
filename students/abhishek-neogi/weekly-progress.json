@@ -1,6 +1,6 @@
 {
     "student_name": "Abhishek Neogi",
-    "last_updated": "2026-12-25",
+    "last_updated": "2027-01-01",
     "entries": [
         {
             "week": "2026-W52",
@@ -16,6 +16,22 @@
             ],
             "blockers": [],
             "submission_date": "2026-12-25"
+        },
+        {
+            "week": "2026-W53",
+            "week_of": "2027-01-01",
+            "work_completed": [
+                "Presented the Stream register PPT.",
+                "Read MC-CGRA Paper",
+                "Started reading Synchronous Data flow paper."
+            ],
+            "plan_for_next_week": [
+                "Keep reading ynchronous Dataflow paper",
+                "Try to complete the shared Compiler paper provided today",
+                "Heterogeneous SoC paper provided today"
+            ],
+            "blockers": [],
+            "submission_date": "2027-01-01"
         }
     ]
 }
