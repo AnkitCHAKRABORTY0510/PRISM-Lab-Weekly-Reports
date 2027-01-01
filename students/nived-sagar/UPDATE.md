@@ -1,4 +1,4 @@
-- Week of: 2026-12-28
+- Week of: 2027-01-01
 - Completed:
   - Read two GPU security papers: Honeycomb (OSDI 2023) and WarpGuard (arXiv 2606.11871)
   - Worked on implementing Aegis on the Blackwell GPU workstation (in progress)
