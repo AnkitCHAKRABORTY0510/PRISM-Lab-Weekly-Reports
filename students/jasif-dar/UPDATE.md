@@ -1,17 +1,16 @@
 <!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
-- Week of: 2026-12-25
+- Week of: 2027-01-01
 - Completed:
-   - TESSERA (Journal Extension of SEAM):
+   - Hardware Setup and Flashing:
 
-   - Refining the TESSERA framework, including its overall architecture, system model, design objectives, and research methodology.
-   - Studying, evaluating, and finalizing the protocols, cryptographic mechanisms, communication models, and security components required for the proposed framework.
-   - Upcoming Post-Quantum Cryptography (PQC) Project:
-   - Exploring potential research directions, problem statements, and application domains for the upcoming project.
+   - Setting up the hardware environment required for implementation and testing.
+   - Flashing the hardware and carrying out the associated configuration.
 
 - Next week:
-  
+
+   - Continue hardware configuration and verify the setup through basic functional testing.
    - Continue refining the TESSERA framework, particularly its architecture, system model, protocol selection, and security mechanisms.
    - Further establish the PQC project's problem statement, research objectives, scope, and implementation methodology.
-  
+
 - Blockers:
-  - none
+  - None
