@@ -7,7 +7,7 @@ Status as of 2027-01-01. STALE means no update in more than 7 days, or no report
 | --- | --- | --- | --- | --- | --- |
 | Abhishek Neogi | 2026-12-25 | 2026-12-25 | OK | — | [View](students/abhishek-neogi/README.md) |
 | Adarsh Prakash | 2026-12-25 | 2026-12-25 | OK | — | [View](students/adarsh-prakash/README.md) |
-| Ankit Chakraborty | 2026-12-25 | 2026-12-25 | OK | — | [View](students/ankit-chakraborty/README.md) |
+| Ankit Chakraborty | 2027-01-01 | 2027-01-01 | OK | — | [View](students/ankit-chakraborty/README.md) |
 | Sagar Kumar Panigrah | 2026-12-25 | 2026-12-25 | OK | — | [View](students/sagar-kumar-panigrah/README.md) |
 | Rishita Mishra | 2026-12-25 | 2026-12-25 | OK | — | [View](students/rishita-mishra/README.md) |
 | Nitish Kalita | 2026-12-25 | 2026-12-27 | OK | — | [View](students/nitish-kalita/README.md) |
@@ -72,18 +72,16 @@ Project Associate. Week of 2026-12-25.
 
 ## Ankit Chakraborty
 
-Project Associate. Week of 2026-12-25.
+Project Associate. Week of 2027-01-01.
 
 ### Completed
 
-- CacheSentry : verified on the Kria board that many secrets can be protected at once, measured the demand-paging cost, and re-ran the full test suite with all tests passing. Tested the protection on real crypto and ML programs. AES key recovery fell from 16/16 bytes to 0/16.Ran stress tests with 256 secrets at once, 200,000-trace leakage tests and heavy system load. The protection held in all of them
-- Workshop: Built the WCSCS 2027 page for the PRISM Lab website (not committed yet).
-- Website: Prism Lab website and the repoting sytem fixing (will be committed soon).
+- I worked on the Experiment all the experiment completed, and did some work related to workshop.
 
 ### Next week
 
-- Finishing all the cachesentry experiment overhead measurements.
-- Workshop planings.
+- Documentation, Diagram, presentation.
+- Workshop plannings.
 
 ### Blockers
 

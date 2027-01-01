@@ -3,9 +3,24 @@
 
 **Designation:** Project Associate
 
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2027-01-01 (2026-W53)
+
+### Completed
+
+- I worked on the Experiment all the experiment completed, and did some work related to workshop.
+
+### Next week
+
+- Documentation, Diagram, presentation.
+- Workshop plannings.
+
+### Blockers
+
+- None
 
 ## Week of 2026-12-25 (2026-W52)
 
