@@ -1,6 +1,6 @@
 {
     "student_name": "K. Nivedsagar",
-    "last_updated": "2026-12-25",
+    "last_updated": "2027-01-01",
     "entries": [
         {
             "week": "2026-W52",
@@ -17,6 +17,24 @@
                 "Begin the planned follow-up experiments, starting with how many GPU kernels cuWX covers, try and find other vulnerabilities in the Blackwell"
             ],
             "blockers": []
+        },
+        {
+            "week": "2026-W53",
+            "week_of": "2026-12-28",
+            "work_completed": [
+                "Read two GPU security papers: Honeycomb (OSDI 2023) and WarpGuard (arXiv 2606.11871)",
+                "Worked on implementing Aegis on the Blackwell GPU workstation (in progress)",
+                "Read about graph-based applications for a combined cuDEP and Aegis implementation, and its feasibility",
+                "Started reading the IEEE Access paper on a cyber-physical power system dataset for digital substations"
+            ],
+            "plan_for_next_week": [
+                "Continue reading the cyber-physical power system and digital substation paper",
+                "Get a working implementation running on graph-based applications on the GPU"
+            ],
+            "blockers": [
+                "Implementation and understanding Aegis codebase"
+            ],
+            "submission_date": "2027-01-01"
         }
     ]
 }

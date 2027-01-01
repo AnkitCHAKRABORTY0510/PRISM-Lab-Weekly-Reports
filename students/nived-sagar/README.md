@@ -3,9 +3,27 @@
 
 **Designation:** Intern
 
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2026-12-28 (2026-W53)
+
+### Completed
+
+- Read two GPU security papers: Honeycomb (OSDI 2023) and WarpGuard (arXiv 2606.11871)
+- Worked on implementing Aegis on the Blackwell GPU workstation (in progress)
+- Read about graph-based applications for a combined cuDEP and Aegis implementation, and its feasibility
+- Started reading the IEEE Access paper on a cyber-physical power system dataset for digital substations
+
+### Next week
+
+- Continue reading the cyber-physical power system and digital substation paper
+- Get a working implementation running on graph-based applications on the GPU
+
+### Blockers
+
+- Implementation and understanding Aegis codebase
 
 ## Week of 2026-12-25 (2026-W52)
 
