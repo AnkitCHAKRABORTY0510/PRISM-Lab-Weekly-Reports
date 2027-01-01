@@ -3,9 +3,42 @@
 
 **Designation:** Project Associate
 
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 To report progress, edit [UPDATE.md](UPDATE.md).
+
+## Week of 2027-01-01 (2026-W53)
+
+### Completed
+
+- Further refined the ISLPED manuscript, focusing on research novelty, technical accuracy, architectural consistency, experimental graphs and ACM formatting.
+- Developed the initial AURA Tensor Computing Platform, including configurable computational engines, compiler infrastructure and RTL architecture.
+- Completed initial Python-based compiler and computational fabric regression tests.
+- Completed native 3D tensor engine RTL simulation and MATLAB reference validation.
+- Initiated RTL simulations for 256 × 256 matrix operations and 256 × 256 × 256 tensor operations.
+- Initiated FPGA physical implementation targeting 700 MHz.
+- Explored SCALE-Sim for systolic array simulation, accelerator performance analysis and memory bandwidth estimation.
+- Investigated generalized N-rank tensor processing, hardware-based tensor contraction and Einstein summation.
+- Studied output-stationary, weight-stationary and input-stationary dataflow architectures.
+- Compared GPU, FPGA, TPU and CGRA architectures for parallel and tensor computing.
+- Studied Google TPU architecture, computational capabilities and FPGA implementation feasibility.
+- Identified the following research papers relevant to tensor processor development:
+- In-Datacenter Performance Analysis of a Tensor Processing Unit — Google, ISCA 2017 https://arxiv.org/abs/1704.04760
+- SCALE-Sim: Systolic CNN Accelerator Simulator https://arxiv.org/abs/1811.02883
+- SCALE-Sim v3: A Modular Cycle-Accurate Systolic Accelerator Simulator for End-to-End System Analysis — IEEE ISPASS 2025 https://arxiv.org/abs/2504.15377
+- Reviewed RISC-V SoC and IOMMU architecture, FPGA register verification and arbitration regression results.
+- Explored FinFET and GAAFET device architectures and advanced semiconductor technology scaling.
+- Investigated industrial and government-sponsored research grants, including AMD academic research collaboration opportunities.
+- Explored Network-on-Chip architectures for workshop demonstrations.
+- Coordinated participant communications and travel arrangements for WCSCS 2027.
+
+### Next week
+
+- NA
+
+### Blockers
+
+- None
 
 ## Week of 2026-12-25 (2026-W52)
 
