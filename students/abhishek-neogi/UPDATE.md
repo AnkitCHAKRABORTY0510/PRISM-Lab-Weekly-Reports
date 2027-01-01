@@ -1,11 +1,12 @@
 <!-- New week: copy the newest block, paste it above the old ones, then change its date and points. Keep the old weeks. Start every item with "- ". -->
-- Week of: 2026-12-25
+- Week of: 2027-01-01
 - Completed:
-  - Made PPT and can present: Stream Register, Snicth, Indirection Stream register. Link : https://canva.link/ome3unh42vzw7s8
-  - Read other given paper as well, but not included in PPT, just focusing on core concept of SSR.
-  - Found few gaps but needed more thorough review.
-  - Made TA instruction, for upcomming Compiler Design course.
+  - Presented the Stream register PPT.
+  - Read MC-CGRA Paper
+  - Started reading Synchronous Data flow paper.
 - Next week:
-  - Finding research paper to validate the gaps.
+  - Keep reading ynchronous Dataflow paper
+  - Try to complete the shared Compiler paper provided today
+  - Heterogeneous SoC paper provided today
 - Blockers:
   - none
