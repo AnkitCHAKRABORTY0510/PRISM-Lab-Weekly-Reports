@@ -15,7 +15,7 @@ Status as of 2027-01-01. STALE means no update in more than 7 days, or no report
 | Anupam Das | — | — | STALE | — | [View](students/anupam-das/README.md) |
 | Ritik Tiwari | — | — | STALE | — | [View](students/ritik-tiwari/README.md) |
 | Pendurthi Pavan Sri Sai | 2026-12-28 | 2027-01-01 | OK | KESTREL patent: need your approval, Sir, and the institute's clearance to file before 10 January 2027. | [View](students/pavan-pendurthi/README.md) |
-| K. Nivedsagar | 2026-12-28 | 2027-01-01 | OK | Implementation and understanding Aegis codebase | [View](students/nived-sagar/README.md) |
+| K. Nivedsagar | 2027-01-01 | 2027-01-01 | OK | Implementation and understanding Aegis codebase | [View](students/nived-sagar/README.md) |
 | Rama Neeraj Dungala | — | — | STALE | — | [View](students/rama-neeraj-dungala/README.md) |
 | Jasif Dar | 2026-12-25 | 2026-12-25 | OK | — | [View](students/jasif-dar/README.md) |
 
@@ -197,7 +197,7 @@ Intern. Week of 2026-12-28.
 
 ## K. Nivedsagar
 
-Intern. Week of 2026-12-28.
+Intern. Week of 2027-01-01.
 
 ### Completed
 

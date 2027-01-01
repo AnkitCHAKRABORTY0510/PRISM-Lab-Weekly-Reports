@@ -7,7 +7,7 @@
 
 To report progress, edit [UPDATE.md](UPDATE.md).
 
-## Week of 2026-12-28 (2026-W53)
+## Week of 2027-01-01 (2026-W53)
 
 ### Completed
 
